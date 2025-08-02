@@ -1,0 +1,13 @@
+# Node.js
+weatherApp/
+node_modules/
+.env
+*.log
+npm-debug.log*
+.DS_Store
+
+# VSCode
+.vscode/
+
+# sistema operacional
+Thumbs.db
